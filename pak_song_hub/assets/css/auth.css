@@ -1,0 +1,379 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #080b10;
+    color: #ffffff;
+}
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* ================= LEFT ================= */
+
+.auth-intro {
+    width: 48%;
+    padding: 45px 7%;
+    display: flex;
+    flex-direction: column;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(32, 201, 151, .16),
+            transparent 40%
+        ),
+        #0b0f15;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand i,
+.brand span {
+    color: #20c997;
+}
+
+.intro-content {
+    margin: auto 0;
+    max-width: 550px;
+}
+
+.small-label {
+    color: #20c997;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.intro-content h1 {
+    font-size: clamp(40px, 5vw, 68px);
+    line-height: 1.08;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.intro-content h1 span {
+    color: #20c997;
+}
+
+.intro-content p {
+    color: #8a929f;
+    line-height: 1.8;
+    font-size: 14px;
+    max-width: 470px;
+}
+
+.music-points {
+    margin-top: 35px;
+}
+
+.music-points div {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    margin-bottom: 16px;
+    color: #a9b0ba;
+    font-size: 13px;
+}
+
+.music-points i {
+    color: #20c997;
+}
+
+
+/* ================= RIGHT ================= */
+
+.auth-panel {
+    width: 52%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: #080b10;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 470px;
+    background: #12161d;
+    border: 1px solid #252b35;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 25px 70px rgba(0,0,0,.3);
+}
+
+
+/* ================= TABS ================= */
+
+.auth-tabs {
+    display: flex;
+    background: #0c1016;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 30px;
+}
+
+.auth-tab {
+    width: 50%;
+    border: 0;
+    padding: 11px;
+    border-radius: 7px;
+    background: transparent;
+    color: #747c89;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-tab.active {
+    background: #20c997;
+    color: #06110d;
+}
+
+
+/* ================= HEADING ================= */
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.form-heading p {
+    color: #737b87;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* ================= INPUTS ================= */
+
+.input-group-custom {
+    margin-bottom: 18px;
+}
+
+.input-group-custom label {
+    display: block;
+    color: #aeb5bf;
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.input-box {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 14px;
+
+    background: #0c1016;
+    border: 1px solid #272d37;
+    border-radius: 9px;
+
+    transition: .3s;
+}
+
+.input-box:focus-within {
+    border-color: #20c997;
+    box-shadow: 0 0 0 3px rgba(32,201,151,.08);
+}
+
+.input-box > i {
+    color: #69727f;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.input-box input::placeholder {
+    color: #4f5763;
+}
+
+.password-toggle {
+    background: transparent;
+    border: 0;
+    color: #68717e;
+    cursor: pointer;
+}
+
+
+/* ================= OPTIONS ================= */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 20px;
+    font-size: 10px;
+    color: #737b87;
+}
+
+.form-options a {
+    color: #20c997;
+    text-decoration: none;
+}
+
+.form-options input,
+.terms input {
+    accent-color: #20c997;
+}
+
+
+/* ================= BUTTON ================= */
+
+.main-btn {
+    width: 100%;
+    height: 48px;
+
+    border: 0;
+    border-radius: 9px;
+
+    background: #20c997;
+    color: #06110d;
+
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(32,201,151,.15);
+}
+
+.main-btn i {
+    margin-left: 7px;
+}
+
+
+/* ================= DIVIDER ================= */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #454c57;
+    font-size: 9px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #252b35;
+}
+
+
+/* ================= GOOGLE ================= */
+
+.social-btn {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #292f39;
+    border-radius: 9px;
+    background: transparent;
+    color: #b6bdc7;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.social-btn:hover {
+    background: #191e26;
+}
+
+.social-btn i {
+    margin-right: 8px;
+}
+
+
+/* ================= TERMS ================= */
+
+.terms {
+    display: block;
+    color: #707986;
+    font-size: 9px;
+    margin: 5px 0 18px;
+}
+
+.terms a {
+    color: #20c997;
+    text-decoration: none;
+}
+
+
+/* ================= BACK ================= */
+
+.back-home {
+    text-align: center;
+    margin: 22px 0 0;
+}
+
+.back-home a {
+    color: #69727f;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.back-home a:hover {
+    color: #20c997;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .auth-intro {
+        display: none;
+    }
+
+    .auth-panel {
+        width: 100%;
+        min-height: 100vh;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .auth-panel {
+        padding: 15px;
+    }
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+}
+```

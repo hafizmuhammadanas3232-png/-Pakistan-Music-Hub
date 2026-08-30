@@ -1,0 +1,737 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pakistan Music Hub</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            <i class="bi bi-music-note-beamed"></i>
+            Pakistan <span>Music Hub</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="artists.html">Artists</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="songs.html">Songs</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="albums.html">Albums</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="genres.html">Genres</a>
+                </li>
+
+                <li class="nav-item">
+                    <div class="search-box">
+                        <i class="bi bi-search me-2"></i>
+                        <input type="text"
+                               id="searchInput"
+                               placeholder="Search...">
+                    </div>
+                </li>
+
+                <li class="nav-item ms-lg-2 mt-3 mt-lg-0">
+                    <a class="nav-link login-btn" href="login.html">
+                        Login
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <i class="bi bi-stars"></i>
+                Celebrating Pakistani Music
+            </div>
+
+            <h1>
+                Discover Pakistan's
+                <span>Music</span>
+            </h1>
+
+            <p>
+                Explore the sounds of Pakistan â€” from legendary
+                artists and timeless classics to the newest songs
+                shaping today's music scene.
+            </p>
+
+            <a href="#songs" class="btn hero-btn">
+                <i class="bi bi-play-fill"></i>
+                Explore Music
+            </a>
+
+            <a href="#artists" class="hero-outline">
+                Discover Artists
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= TRENDING ARTISTS ================= -->
+
+<section id="artists">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-end mb-4">
+
+            <div>
+                <h2 class="section-title">
+                    Trending <span>Artists</span>
+                </h2>
+
+                <p class="section-subtitle">
+                    Artists Pakistan is listening to right now.
+                </p>
+            </div>
+
+            <a href="#" class="text-success text-decoration-none">
+                View All â†’
+            </a>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Artist 1 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Atif Aslam</h5>
+                    <p>Pop â€¢ Playback</p>
+
+                </div>
+            </div>
+
+
+            <!-- Artist 2 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Aima Baig</h5>
+                    <p>Pop â€¢ R&B</p>
+
+                </div>
+            </div>
+
+
+            <!-- Artist 3 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Ali Zafar</h5>
+                    <p>Pop â€¢ Rock</p>
+
+                </div>
+            </div>
+
+
+            <!-- Artist 4 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Momina Mustehsan</h5>
+                    <p>Pop â€¢ Sufi</p>
+
+                </div>
+            </div>
+
+
+            <!-- Artist 5 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Bilal Saeed</h5>
+                    <p>Pop â€¢ Punjabi</p>
+
+                </div>
+            </div>
+
+
+            <!-- Artist 6 -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="artist-card">
+
+                    <img class="artist-img"
+                         src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80">
+
+                    <h5>Rahat Fateh</h5>
+                    <p>Qawwali â€¢ Sufi</p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= POPULAR SONGS ================= -->
+
+<section id="songs">
+
+    <div class="container">
+
+        <div class="mb-4">
+
+            <h2 class="section-title">
+                Popular <span>Songs</span>
+            </h2>
+
+            <p class="section-subtitle">
+                The songs everyone is talking about.
+            </p>
+
+        </div>
+
+
+        <div class="song-list">
+
+            <!-- Song 1 -->
+            <div class="song">
+
+                <img class="song-img"
+                     src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=300&q=80">
+
+                <div class="song-info">
+                    <h6>Tera Hone Laga Hoon</h6>
+                    <small>Atif Aslam</small>
+                </div>
+
+                <span class="duration">04:44</span>
+
+                <button class="play-btn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Song 2 -->
+            <div class="song">
+
+                <img class="song-img"
+                     src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=300&q=80">
+
+                <div class="song-info">
+                    <h6>Pasoori</h6>
+                    <small>Ali Sethi â€¢ Shae Gill</small>
+                </div>
+
+                <span class="duration">03:44</span>
+
+                <button class="play-btn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Song 3 -->
+            <div class="song">
+
+                <img class="song-img"
+                     src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=300&q=80">
+
+                <div class="song-info">
+                    <h6>Afreen Afreen</h6>
+                    <small>Rahat Fateh Ali Khan</small>
+                </div>
+
+                <span class="duration">06:40</span>
+
+                <button class="play-btn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Song 4 -->
+            <div class="song">
+
+                <img class="song-img"
+                     src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=300&q=80">
+
+                <div class="song-info">
+                    <h6>Jhoom</h6>
+                    <small>Ali Zafar</small>
+                </div>
+
+                <span class="duration">04:22</span>
+
+                <button class="play-btn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Song 5 -->
+            <div class="song">
+
+                <img class="song-img"
+                     src="https://images.unsplash.com/photo-1524650359799-842906ca1c06?auto=format&fit=crop&w=300&q=80">
+
+                <div class="song-info">
+                    <h6>Uchiyaan Gallan</h6>
+                    <small>Bilal Saeed</small>
+                </div>
+
+                <span class="duration">03:58</span>
+
+                <button class="play-btn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NEW RELEASES ================= -->
+
+<section id="releases">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-end mb-4">
+
+            <div>
+
+                <h2 class="section-title">
+                    New <span>Releases</span>
+                </h2>
+
+                <p class="section-subtitle">
+                    Fresh music from Pakistani artists.
+                </p>
+
+            </div>
+
+            <a href="#" class="text-success text-decoration-none">
+                View All â†’
+            </a>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Release 1 -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="release-card">
+
+                    <img class="release-img"
+                         src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=80">
+
+                    <div class="release-body">
+
+                        <h5>Midnight Dreams</h5>
+                        <p>New Single â€¢ 2026</p>
+
+                        <button class="btn btn-sm btn-success rounded-pill">
+                            <i class="bi bi-play-fill"></i>
+                            Play
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Release 2 -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="release-card">
+
+                    <img class="release-img"
+                         src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80">
+
+                    <div class="release-body">
+
+                        <h5>Safar</h5>
+                        <p>Album â€¢ 2026</p>
+
+                        <button class="btn btn-sm btn-success rounded-pill">
+                            <i class="bi bi-play-fill"></i>
+                            Play
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Release 3 -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="release-card">
+
+                    <img class="release-img"
+                         src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=80">
+
+                    <div class="release-body">
+
+                        <h5>Rang</h5>
+                        <p>EP â€¢ 2026</p>
+
+                        <button class="btn btn-sm btn-success rounded-pill">
+                            <i class="bi bi-play-fill"></i>
+                            Play
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Release 4 -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="release-card">
+
+                    <img class="release-img"
+                         src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80">
+
+                    <div class="release-body">
+
+                        <h5>Ishq</h5>
+                        <p>Single â€¢ 2026</p>
+
+                        <button class="btn btn-sm btn-success rounded-pill">
+                            <i class="bi bi-play-fill"></i>
+                            Play
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED ARTIST ================= -->
+
+<section>
+
+    <div class="container">
+
+        <div class="featured">
+
+            <div class="featured-content">
+
+                <div class="tag">
+                    Featured Artist
+                </div>
+
+                <h2>Atif Aslam</h2>
+
+                <p>
+                    One of Pakistan's most celebrated voices.
+                    Explore his songs, albums, collaborations
+                    and musical journey.
+                </p>
+
+                <a href="#" class="btn hero-btn">
+                    Explore Artist
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GENRES ================= -->
+
+<section id="genres">
+
+    <div class="container">
+
+        <div class="mb-4">
+
+            <h2 class="section-title">
+                Explore <span>Genres</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Find music that matches your mood.
+            </p>
+
+        </div>
+
+
+        <div class="row g-3">
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-pop">
+                    <div class="genre-name">Pop</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-rock">
+                    <div class="genre-name">Rock</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-sufi">
+                    <div class="genre-name">Sufi</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-qawwali">
+                    <div class="genre-name">Qawwali</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-punjabi">
+                    <div class="genre-name">Punjabi</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-indie">
+                    <div class="genre-name">Indie</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-classical">
+                    <div class="genre-name">Classical</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="genre-card genre-desi">
+                    <div class="genre-name">Desi</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <div class="footer-brand">
+                    <i class="bi bi-music-note-beamed"></i>
+                    Pakistan <span>Music Hub</span>
+                </div>
+
+                <p class="mt-3">
+                    Discover, explore and celebrate the diverse
+                    sounds of Pakistani music.
+                </p>
+
+                <div class="mt-3">
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-6 col-lg-2">
+
+                <h6>Explore</h6>
+
+                <ul class="mt-3">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#artists">Artists</a></li>
+                    <li><a href="#songs">Songs</a></li>
+                    <li><a href="#releases">Albums</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="col-6 col-lg-2">
+
+                <h6>Genres</h6>
+
+                <ul class="mt-3">
+                    <li><a href="#">Pop</a></li>
+                    <li><a href="#">Rock</a></li>
+                    <li><a href="#">Sufi</a></li>
+                    <li><a href="#">Qawwali</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-4">
+
+                <h6>Stay Connected</h6>
+
+                <p class="mt-3">
+                    Subscribe for the latest Pakistani music,
+                    artists and new releases.
+                </p>
+
+                <div class="input-group">
+
+                    <input type="email"
+                           id="emailInput"
+                           class="form-control bg-dark text-white border-secondary"
+                           placeholder="Your email">
+
+                    <button class="btn btn-success"
+                            onclick="subscribeUser()">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            Â© 2026 Pakistan Music Hub. All Rights Reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+
+
+
+

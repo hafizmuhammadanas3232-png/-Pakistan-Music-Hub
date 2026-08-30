@@ -1,0 +1,511 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Artist | Pakistan Music Hub</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/admin/admin-forms.css">
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-brand">
+
+        <a href="admin-dashboard.html">
+            <i class="bi bi-music-note-beamed"></i>
+            Pakistan <span>Music Hub</span>
+        </a>
+
+        <small>ADMIN PANEL</small>
+
+    </div>
+
+
+    <div class="admin-profile">
+
+        <div class="admin-avatar">
+            A
+        </div>
+
+        <div>
+            <h6>Admin</h6>
+            <span>Administrator</span>
+        </div>
+
+    </div>
+
+
+    <div class="sidebar-title">
+        MAIN MENU
+    </div>
+
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin-dashboard.html">
+                <i class="bi bi-grid-1x2-fill"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="active">
+                <i class="bi bi-people"></i>
+                Manage Artists
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-add-song.html">
+                <i class="bi bi-music-note-list"></i>
+                Manage Songs
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="bi bi-disc"></i>
+                Manage Albums
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="bi bi-person-lines-fill"></i>
+                Manage Users
+            </a>
+        </li>
+
+    </ul>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="#">
+            <i class="bi bi-gear"></i>
+            Settings
+        </a>
+
+        <a href="index.html">
+            <i class="bi bi-box-arrow-left"></i>
+            Back to Website
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main-content">
+
+    <!-- HEADER -->
+
+    <div class="page-header">
+
+        <div>
+
+            <span>
+                ARTIST MANAGEMENT
+            </span>
+
+            <h1>
+                Add New Artist
+            </h1>
+
+            <p>
+                Create a new artist profile for Pakistan Music Hub.
+            </p>
+
+        </div>
+
+
+        <a
+            href="admin-dashboard.html"
+            class="back-btn"
+        >
+            <i class="bi bi-arrow-left"></i>
+            Dashboard
+        </a>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <div class="form-card">
+
+        <div class="form-card-header">
+
+            <div class="form-icon">
+                <i class="bi bi-person-plus-fill"></i>
+            </div>
+
+            <div>
+
+                <h2>
+                    Artist Information
+                </h2>
+
+                <p>
+                    Enter the artist's basic information below.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form id="artistForm">
+
+            <div class="row g-4">
+
+
+                <!-- ARTIST NAME -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Artist Name
+                        <span>*</span>
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-person"></i>
+
+                        <input
+                            type="text"
+                            name="artist_name"
+                            placeholder="e.g. Atif Aslam"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CATEGORY -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Category
+                        <span>*</span>
+                    </label>
+
+                    <select
+                        name="category"
+                        required
+                    >
+
+                        <option value="">
+                            Select Category
+                        </option>
+
+                        <option>Singer</option>
+                        <option>Rapper</option>
+                        <option>Band</option>
+                        <option>Qawwali</option>
+                        <option>Pop</option>
+                        <option>Rock</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CITY -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        City
+                        <span>*</span>
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-geo-alt"></i>
+
+                        <input
+                            type="text"
+                            name="city"
+                            placeholder="e.g. Lahore"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- LANGUAGE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Primary Language
+                    </label>
+
+                    <select name="language">
+
+                        <option value="">
+                            Select Language
+                        </option>
+
+                        <option>Urdu</option>
+                        <option>Punjabi</option>
+                        <option>Pashto</option>
+                        <option>Sindhi</option>
+                        <option>Balochi</option>
+                        <option>English</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- GENRE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Genre
+                        <span>*</span>
+                    </label>
+
+                    <select
+                        name="genre"
+                        required
+                    >
+
+                        <option value="">
+                            Select Genre
+                        </option>
+
+                        <option>Pop</option>
+                        <option>Rock</option>
+                        <option>Hip-Hop</option>
+                        <option>Qawwali</option>
+                        <option>Sufi</option>
+                        <option>Folk</option>
+                        <option>Classical</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PROFILE IMAGE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Profile Image URL
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-image"></i>
+
+                        <input
+                            type="url"
+                            name="profile_image"
+                            placeholder="https://example.com/artist.jpg"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- COVER IMAGE -->
+
+                <div class="col-12">
+
+                    <label>
+                        Cover Image URL
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-card-image"></i>
+
+                        <input
+                            type="url"
+                            name="cover_image"
+                            placeholder="https://example.com/cover.jpg"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- BIO -->
+
+                <div class="col-12">
+
+                    <label>
+                        Artist Bio
+                    </label>
+
+                    <textarea
+                        name="bio"
+                        rows="6"
+                        placeholder="Write a short biography about the artist..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- SOCIAL LINKS -->
+
+                <div class="col-md-4">
+
+                    <label>
+                        Instagram
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-instagram"></i>
+
+                        <input
+                            type="url"
+                            name="instagram"
+                            placeholder="Instagram URL"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <label>
+                        YouTube
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-youtube"></i>
+
+                        <input
+                            type="url"
+                            name="youtube"
+                            placeholder="YouTube URL"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <label>
+                        Facebook
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-facebook"></i>
+
+                        <input
+                            type="url"
+                            name="facebook"
+                            placeholder="Facebook URL"
+                        >
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- BUTTONS -->
+
+            <div class="form-actions">
+
+                <button
+                    type="reset"
+                    class="cancel-btn"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+                    <i class="bi bi-check-lg"></i>
+                    Add Artist
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</main>
+
+
+<script>
+
+document.getElementById("artistForm").addEventListener(
+    "submit",
+    function(event) {
+
+        event.preventDefault();
+
+        alert("Artist added successfully!");
+
+        this.reset();
+
+    }
+);
+
+</script>
+
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,1235 @@
+```css
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0d12;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background: rgba(11, 13, 18, 0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #20242d;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.navbar-brand span {
+    color: #20c997;
+}
+
+.nav-link {
+    color: #9da4b1 !important;
+    font-size: 14px;
+    margin: 0 6px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #20c997 !important;
+}
+
+.login-btn {
+    display: inline-block;
+    background: #20c997;
+    color: #07110d;
+    padding: 9px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.search-icon {
+    font-size: 17px;
+}
+
+
+/* ================= ARTIST HERO ================= */
+
+.artist-hero {
+    min-height: 540px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: flex-end;
+}
+
+.cover-image {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+}
+
+.cover-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+}
+
+.cover-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(11,13,18,.35) 0%,
+            rgba(11,13,18,.5) 45%,
+            #0b0d12 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    padding-bottom: 55px;
+}
+
+
+/* ================= PROFILE IMAGE ================= */
+
+.profile-image-wrapper {
+    position: relative;
+
+    display: inline-block;
+}
+
+.profile-image {
+    width: 215px;
+    height: 215px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 6px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.5);
+}
+
+.verified-badge {
+    position: absolute;
+
+    right: 12px;
+    bottom: 18px;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #20c997;
+
+    color: #07110d;
+
+    border: 4px solid #0b0d12;
+
+    border-radius: 50%;
+
+    font-size: 14px;
+}
+
+
+/* ================= ARTIST INFO ================= */
+
+.artist-information {
+    padding-left: 20px;
+}
+
+.artist-label {
+    display: inline-block;
+
+    color: #20c997;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 10px;
+}
+
+.artist-information h1 {
+    font-size: clamp(42px, 6vw, 72px);
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+}
+
+.artist-details {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-bottom: 20px;
+}
+
+.artist-details span {
+    color: #b4bac5;
+
+    font-size: 13px;
+}
+
+.artist-details i {
+    color: #20c997;
+
+    margin-right: 5px;
+}
+
+
+/* ================= SOCIAL ================= */
+
+.social-links {
+    display: flex;
+
+    gap: 9px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    transition: .3s;
+}
+
+.social-links a:hover {
+    background: #20c997;
+
+    color: #07110d;
+
+    transform: translateY(-3px);
+}
+
+
+/* ================= STATS ================= */
+
+.stats-section {
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: -1px;
+}
+
+.stats-card {
+    background: #14171e;
+
+    border: 1px solid #252a34;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.25);
+}
+
+.stat-item {
+    text-align: center;
+
+    border-right: 1px solid #282d36;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-item strong {
+    display: block;
+
+    color: #20c997;
+
+    font-size: 25px;
+
+    margin-bottom: 4px;
+}
+
+.stat-item span {
+    color: #777f8d;
+
+    font-size: 11px;
+}
+
+
+/* ================= PROFILE SECTION ================= */
+
+.profile-section {
+    padding: 60px 0 100px;
+}
+
+
+/* ================= TABS ================= */
+
+.profile-tabs {
+    display: flex;
+
+    gap: 8px;
+
+    overflow-x: auto;
+
+    border-bottom: 1px solid #242933;
+
+    margin-bottom: 45px;
+}
+
+.profile-tabs::-webkit-scrollbar {
+    height: 3px;
+}
+
+.profile-tabs::-webkit-scrollbar-thumb {
+    background: #20c997;
+}
+
+.profile-tab {
+    white-space: nowrap;
+
+    border: none;
+
+    background: transparent;
+
+    color: #737b89;
+
+    padding: 15px 20px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    transition: .3s;
+}
+
+.profile-tab i {
+    margin-right: 6px;
+}
+
+.profile-tab:hover,
+.profile-tab.active {
+    color: #20c997;
+}
+
+.profile-tab.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: -1px;
+
+    height: 2px;
+
+    background: #20c997;
+}
+
+
+/* ================= TAB CONTENT ================= */
+
+.tab-content {
+    display: none;
+
+    animation: fadeIn .4s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.small-label {
+    color: #20c997;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+
+    margin-top: 5px;
+
+    margin-bottom: 0;
+}
+
+.play-all-btn {
+    border: none;
+
+    background: #20c997;
+
+    color: #07110d;
+
+    padding: 11px 17px;
+
+    border-radius: 25px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.track-count {
+    color: #6e7683;
+
+    font-size: 12px;
+}
+
+
+/* ================= CONTENT CARD ================= */
+
+.content-card {
+    background: #14171e;
+
+    border: 1px solid #252a34;
+
+    border-radius: 18px;
+
+    padding: 22px;
+}
+
+.card-title {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+}
+
+.card-title h4 {
+    font-size: 17px;
+
+    margin: 0;
+}
+
+.view-all {
+    color: #20c997;
+
+    font-size: 11px;
+
+    text-decoration: none;
+}
+
+
+/* ================= SONG ITEM ================= */
+
+.song-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #242933;
+}
+
+.song-item:last-child {
+    border-bottom: none;
+}
+
+.song-number {
+    color: #59616e;
+
+    font-size: 11px;
+
+    width: 20px;
+}
+
+.song-cover {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+}
+
+.song-cover img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+.song-info {
+    flex: 1;
+}
+
+.song-info h6 {
+    font-size: 13px;
+
+    margin: 0 0 4px;
+}
+
+.song-info span {
+    color: #68717e;
+
+    font-size: 10px;
+}
+
+.song-play {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #303641;
+
+    background: #1a1e26;
+
+    color: #20c997;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.song-play:hover {
+    background: #20c997;
+
+    color: #07110d;
+}
+
+
+/* ================= FEATURE ALBUM ================= */
+
+.album-feature {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 13px;
+
+    min-height: 340px;
+}
+
+.album-feature > img {
+    width: 100%;
+    height: 340px;
+
+    object-fit: cover;
+}
+
+.album-feature::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.9),
+            transparent
+        );
+}
+
+.album-info {
+    position: absolute;
+
+    z-index: 2;
+
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+}
+
+.album-info > span {
+    color: #20c997;
+
+    font-size: 10px;
+}
+
+.album-info h3 {
+    font-size: 27px;
+
+    margin: 5px 0;
+}
+
+.album-info p {
+    color: #adb4bf;
+
+    font-size: 11px;
+}
+
+.play-album {
+    border: none;
+
+    background: #20c997;
+
+    color: #07110d;
+
+    padding: 9px 14px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* ================= SONGS TABLE ================= */
+
+.songs-header {
+    display: grid;
+
+    grid-template-columns:
+        40px 1fr 100px 80px 40px;
+
+    color: #626b78;
+
+    font-size: 10px;
+
+    padding: 10px 5px;
+
+    border-bottom: 1px solid #272c35;
+}
+
+.full-song {
+    display: grid;
+
+    grid-template-columns:
+        40px 1fr 100px 80px 40px;
+
+    align-items: center;
+
+    padding: 13px 5px;
+
+    border-bottom: 1px solid #242933;
+
+    font-size: 11px;
+}
+
+.full-song:last-child {
+    border-bottom: none;
+}
+
+.full-song-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.full-song-name img {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 7px;
+
+    object-fit: cover;
+}
+
+.full-song-name strong {
+    display: block;
+
+    font-size: 12px;
+}
+
+.full-song-name small {
+    display: block;
+
+    color: #626b78;
+
+    font-size: 9px;
+
+    margin-top: 3px;
+}
+
+.muted-text {
+    color: #707987;
+}
+
+
+/* ================= ALBUM GRID ================= */
+
+.album-card {
+    background: #14171e;
+
+    border: 1px solid #252a34;
+
+    border-radius: 15px;
+
+    padding: 12px;
+
+    transition: .3s;
+}
+
+.album-card:hover {
+    border-color: #20c997;
+
+    transform: translateY(-5px);
+}
+
+.album-cover {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    margin-bottom: 14px;
+}
+
+.album-cover img {
+    width: 100%;
+
+    aspect-ratio: 1;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.album-cover button {
+    position: absolute;
+
+    right: 12px;
+    bottom: 12px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #20c997;
+
+    color: #07110d;
+
+    font-size: 18px;
+
+    opacity: 0;
+
+    transform: translateY(8px);
+
+    transition: .3s;
+}
+
+.album-card:hover .album-cover button {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+.album-card h5 {
+    font-size: 14px;
+
+    margin: 0 0 5px;
+}
+
+.album-card p {
+    color: #6c7481;
+
+    font-size: 10px;
+
+    margin: 0;
+}
+
+
+/* ================= COLLABORATIONS ================= */
+
+.collab-card {
+    background: #14171e;
+
+    border: 1px solid #252a34;
+
+    border-radius: 17px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.collab-card:hover {
+    border-color: #20c997;
+
+    transform: translateY(-5px);
+}
+
+.collab-images {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.collab-images img {
+    width: 85px;
+    height: 85px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid #14171e;
+}
+
+.collab-images img + img {
+    margin-left: -20px;
+}
+
+.collab-icon {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #20c997;
+
+    color: #07110d;
+
+    border-radius: 50%;
+
+    z-index: 3;
+
+    margin: 0 -7px;
+
+    border: 3px solid #14171e;
+}
+
+.collab-card h5 {
+    font-size: 14px;
+
+    margin-bottom: 7px;
+}
+
+.collab-card p {
+    color: #68717e;
+
+    font-size: 10px;
+
+    margin: 0;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-card {
+    display: grid;
+
+    grid-template-columns: 80px 1fr;
+
+    gap: 25px;
+
+    background: #14171e;
+
+    border: 1px solid #252a34;
+
+    border-radius: 18px;
+
+    padding: 35px;
+}
+
+.about-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 15px;
+
+    background: rgba(32,201,151,.1);
+
+    color: #20c997;
+
+    font-size: 28px;
+}
+
+.about-card p {
+    color: #858e9b;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin-bottom: 17px;
+}
+
+.bio-details {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #282d36;
+}
+
+.bio-details span {
+    display: block;
+
+    color: #616a77;
+
+    font-size: 10px;
+
+    margin-bottom: 4px;
+}
+
+.bio-details strong {
+    font-size: 12px;
+
+    color: #c5cad2;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #080a0e;
+
+    border-top: 1px solid #20242d;
+
+    padding: 60px 0 20px;
+}
+
+.footer-brand {
+    font-size: 21px;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+}
+
+.footer-brand span {
+    color: #20c997;
+}
+
+footer p {
+    color: #777f8d;
+
+    font-size: 13px;
+
+    max-width: 420px;
+
+    line-height: 1.7;
+}
+
+footer h6 {
+    margin-bottom: 20px;
+}
+
+footer a {
+    display: block;
+
+    color: #777f8d;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    margin-bottom: 11px;
+
+    transition: .3s;
+}
+
+footer a:hover {
+    color: #20c997;
+}
+
+.footer-social {
+    display: flex;
+
+    gap: 8px;
+}
+
+.footer-social a {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #151820;
+
+    border-radius: 50%;
+
+    margin: 0;
+}
+
+.footer-social a:hover {
+    background: #20c997;
+
+    color: #07110d;
+}
+
+.copyright {
+    border-top: 1px solid #20242d;
+
+    margin-top: 40px;
+
+    padding-top: 20px;
+
+    text-align: center;
+
+    color: #606774;
+
+    font-size: 11px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .artist-hero {
+        min-height: 650px;
+    }
+
+    .hero-content {
+        padding-bottom: 40px;
+    }
+
+    .artist-information {
+        padding-left: 0;
+
+        margin-top: 25px;
+
+        text-align: center;
+    }
+
+    .artist-details,
+    .social-links {
+        justify-content: center;
+    }
+
+    .profile-image-wrapper {
+        margin: auto;
+    }
+
+    .stats-card {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .stat-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .stat-item:nth-child(1),
+    .stat-item:nth-child(2) {
+        border-bottom: 1px solid #282d36;
+
+        padding-bottom: 15px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .artist-hero {
+        min-height: 670px;
+    }
+
+    .profile-image {
+        width: 170px;
+        height: 170px;
+    }
+
+    .artist-information h1 {
+        font-size: 45px;
+    }
+
+    .profile-section {
+        padding-top: 40px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .play-all-btn {
+        font-size: 10px;
+
+        padding: 9px 12px;
+    }
+
+    .songs-header {
+        display: none;
+    }
+
+    .full-song {
+        grid-template-columns:
+            30px 1fr 40px;
+    }
+
+    .full-song > .muted-text {
+        display: none;
+    }
+
+    .about-card {
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+    }
+
+    .about-icon {
+        margin-bottom: 5px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .artist-hero {
+        min-height: 630px;
+    }
+
+    .artist-information h1 {
+        font-size: 38px;
+    }
+
+    .artist-details {
+        gap: 9px;
+
+        flex-direction: column;
+    }
+
+    .stats-card {
+        padding: 18px 10px;
+    }
+
+    .stat-item strong {
+        font-size: 20px;
+    }
+
+    .stat-item span {
+        font-size: 9px;
+    }
+
+    .profile-tab {
+        padding: 13px 14px;
+
+        font-size: 11px;
+    }
+
+    .content-card {
+        padding: 15px;
+    }
+
+}

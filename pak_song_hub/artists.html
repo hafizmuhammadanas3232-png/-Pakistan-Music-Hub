@@ -1,0 +1,1133 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artists | Pakistan Music Hub</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/artists.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-music-note-beamed"></i>
+            Pakistan <span>Music Hub</span>
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="artists.html">
+                        Artists
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Songs
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Albums
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Genres
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-2">
+                    <a href="#" class="login-btn">
+                        Login
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-header">
+
+    <div class="container">
+
+        <div class="header-content">
+
+            <span class="page-badge">
+                <i class="bi bi-mic-fill"></i>
+                Pakistani Music
+            </span>
+
+            <h1>
+                Explore <span>Artists</span>
+            </h1>
+
+            <p>
+                Discover singers, rappers, bands and legendary
+                voices from across Pakistan.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<section class="artists-section">
+
+    <div class="container">
+
+
+        <!-- SEARCH BAR -->
+
+        <div class="search-wrapper">
+
+            <div class="artist-search">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="artistSearch"
+                    placeholder="Search artists..."
+                >
+
+                <button id="clearSearch">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY TABS -->
+
+        <div class="category-tabs">
+
+            <button class="category-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="category-btn" data-category="singer">
+                Singers
+            </button>
+
+            <button class="category-btn" data-category="rapper">
+                Rappers
+            </button>
+
+            <button class="category-btn" data-category="band">
+                Bands
+            </button>
+
+            <button class="category-btn" data-category="qawwali">
+                Qawwali
+            </button>
+
+            <button class="category-btn" data-category="pop">
+                Pop
+            </button>
+
+            <button class="category-btn" data-category="rock">
+                Rock
+            </button>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- ================= FILTER SIDEBAR ================= -->
+
+            <div class="col-lg-3">
+
+                <div class="filter-card">
+
+                    <div class="filter-heading">
+
+                        <h5>
+                            <i class="bi bi-sliders"></i>
+                            Filters
+                        </h5>
+
+                        <button id="resetFilters">
+                            Reset
+                        </button>
+
+                    </div>
+
+
+                    <!-- Genre -->
+
+                    <div class="filter-group">
+
+                        <label>
+                            Genre
+                        </label>
+
+                        <select id="genreFilter">
+
+                            <option value="all">
+                                All Genres
+                            </option>
+
+                            <option value="pop">
+                                Pop
+                            </option>
+
+                            <option value="rock">
+                                Rock
+                            </option>
+
+                            <option value="sufi">
+                                Sufi
+                            </option>
+
+                            <option value="qawwali">
+                                Qawwali
+                            </option>
+
+                            <option value="punjabi">
+                                Punjabi
+                            </option>
+
+                            <option value="hiphop">
+                                Hip Hop
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- City -->
+
+                    <div class="filter-group">
+
+                        <label>
+                            City
+                        </label>
+
+                        <select id="cityFilter">
+
+                            <option value="all">
+                                All Cities
+                            </option>
+
+                            <option value="lahore">
+                                Lahore
+                            </option>
+
+                            <option value="karachi">
+                                Karachi
+                            </option>
+
+                            <option value="islamabad">
+                                Islamabad
+                            </option>
+
+                            <option value="peshawar">
+                                Peshawar
+                            </option>
+
+                            <option value="multan">
+                                Multan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Language -->
+
+                    <div class="filter-group">
+
+                        <label>
+                            Language
+                        </label>
+
+                        <select id="languageFilter">
+
+                            <option value="all">
+                                All Languages
+                            </option>
+
+                            <option value="urdu">
+                                Urdu
+                            </option>
+
+                            <option value="punjabi">
+                                Punjabi
+                            </option>
+
+                            <option value="pashto">
+                                Pashto
+                            </option>
+
+                            <option value="sindhi">
+                                Sindhi
+                            </option>
+
+                            <option value="english">
+                                English
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Sort -->
+
+                    <div class="filter-group">
+
+                        <label>
+                            Sort By
+                        </label>
+
+                        <select id="sortFilter">
+
+                            <option value="default">
+                                Recommended
+                            </option>
+
+                            <option value="az">
+                                Name A-Z
+                            </option>
+
+                            <option value="za">
+                                Name Z-A
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Filter Button -->
+
+                    <button
+                        class="apply-filter"
+                        id="applyFilter"
+                    >
+                        <i class="bi bi-funnel"></i>
+                        Apply Filters
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= ARTISTS AREA ================= -->
+
+            <div class="col-lg-9">
+
+
+                <!-- Results Header -->
+
+                <div class="results-header">
+
+                    <div>
+
+                        <h4>
+                            Pakistani Artists
+                        </h4>
+
+                        <p id="resultsCount">
+                            Showing 9 artists
+                        </p>
+
+                    </div>
+
+                    <div class="view-buttons">
+
+                        <button class="view-btn active">
+                            <i class="bi bi-grid-3x3-gap-fill"></i>
+                        </button>
+
+                        <button class="view-btn">
+                            <i class="bi bi-list"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= ARTIST GRID ================= -->
+
+                <div
+                    class="row g-4"
+                    id="artistsGrid"
+                >
+
+
+                    <!-- Artist 1 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer pop"
+                        data-genre="pop"
+                        data-city="lahore"
+                        data-language="urdu"
+                        data-name="Atif Aslam"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80"
+                                    alt="Atif Aslam"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Atif Aslam
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Lahore, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Pop
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a
+                                    href="#"
+                                    class="profile-link"
+                                >
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 2 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer pop"
+                        data-genre="pop"
+                        data-city="karachi"
+                        data-language="urdu"
+                        data-name="Aima Baig"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+                                    alt="Aima Baig"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Aima Baig
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Karachi, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Pop
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 3 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer rock"
+                        data-genre="rock"
+                        data-city="lahore"
+                        data-language="urdu"
+                        data-name="Ali Zafar"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
+                                    alt="Ali Zafar"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Ali Zafar
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Lahore, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Rock
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 4 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer sufi"
+                        data-genre="sufi"
+                        data-city="islamabad"
+                        data-language="urdu"
+                        data-name="Momina Mustehsan"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80"
+                                    alt="Momina Mustehsan"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Momina Mustehsan
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Islamabad, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Sufi
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 5 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="rapper hiphop"
+                        data-genre="hiphop"
+                        data-city="lahore"
+                        data-language="punjabi"
+                        data-name="Young Stunners"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1521337581100-8ca9a73a5f79?auto=format&fit=crop&w=600&q=80"
+                                    alt="Young Stunners"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Rapper
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Young Stunners
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Lahore, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Hip Hop
+                                    </span>
+
+                                    <span>
+                                        Punjabi
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 6 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="qawwali singer"
+                        data-genre="qawwali"
+                        data-city="lahore"
+                        data-language="urdu"
+                        data-name="Rahat Fateh Ali Khan"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                                    alt="Rahat Fateh Ali Khan"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Qawwali
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Rahat Fateh Ali Khan
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Lahore, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Qawwali
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 7 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="band rock"
+                        data-genre="rock"
+                        data-city="lahore"
+                        data-language="urdu"
+                        data-name="Junoon"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80"
+                                    alt="Junoon"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Band
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Junoon
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Lahore, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Rock
+                                    </span>
+
+                                    <span>
+                                        Urdu
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 8 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer punjabi"
+                        data-genre="punjabi"
+                        data-city="multan"
+                        data-language="punjabi"
+                        data-name="Bilal Saeed"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80"
+                                    alt="Bilal Saeed"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Bilal Saeed
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Multan, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Punjabi
+                                    </span>
+
+                                    <span>
+                                        Punjabi
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Artist 9 -->
+
+                    <div
+                        class="col-md-6 col-xl-4 artist-item"
+                        data-category="singer sufi"
+                        data-genre="sufi"
+                        data-city="peshawar"
+                        data-language="pashto"
+                        data-name="Ali Sethi"
+                    >
+
+                        <div class="artist-card">
+
+                            <div class="artist-image-wrapper">
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=600&q=80"
+                                    alt="Ali Sethi"
+                                    class="artist-image"
+                                >
+
+                                <span class="artist-category">
+                                    Singer
+                                </span>
+
+                            </div>
+
+                            <div class="artist-body">
+
+                                <h5>
+                                    Ali Sethi
+                                </h5>
+
+                                <p>
+                                    <i class="bi bi-geo-alt"></i>
+                                    Peshawar, Pakistan
+                                </p>
+
+                                <div class="artist-meta">
+                                    <span>
+                                        <i class="bi bi-music-note"></i>
+                                        Sufi
+                                    </span>
+
+                                    <span>
+                                        Pashto
+                                    </span>
+                                </div>
+
+                                <a href="#" class="profile-link">
+                                    View Profile
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- No Results -->
+
+                <div
+                    id="noResults"
+                    class="no-results"
+                >
+
+                    <i class="bi bi-music-note-list"></i>
+
+                    <h4>
+                        No Artists Found
+                    </h4>
+
+                    <p>
+                        Try changing your search or filters.
+                    </p>
+
+                </div>
+
+
+                <!-- Pagination -->
+
+                <div class="pagination-wrapper">
+
+                    <button class="page-btn">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+
+                    <button class="page-btn active">
+                        1
+                    </button>
+
+                    <button class="page-btn">
+                        2
+                    </button>
+
+                    <button class="page-btn">
+                        3
+                    </button>
+
+                    <button class="page-btn">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-5">
+
+                <div class="footer-brand">
+                    <i class="bi bi-music-note-beamed"></i>
+                    Pakistan <span>Music Hub</span>
+                </div>
+
+                <p>
+                    Discover the voices, sounds and stories
+                    of Pakistani music.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-6 col-lg-3">
+
+                <h6>Explore</h6>
+
+                <a href="index.html">Home</a>
+                <a href="artists.html">Artists</a>
+                <a href="#">Songs</a>
+                <a href="#">Albums</a>
+
+            </div>
+
+
+            <div class="col-6 col-lg-4">
+
+                <h6>Music Genres</h6>
+
+                <a href="#">Pop</a>
+                <a href="#">Rock</a>
+                <a href="#">Sufi</a>
+                <a href="#">Qawwali</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            Â© 2026 Pakistan Music Hub.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<!-- Custom JS -->
+
+<script src="assets/js/artists.js"></script>
+
+</body>
+</html>
+
+
+
+

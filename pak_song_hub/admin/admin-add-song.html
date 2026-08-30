@@ -1,0 +1,605 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Song | Pakistan Music Hub</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../assets/css/admin/admin-forms.css">
+
+</head>
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-brand">
+
+        <a href="admin-dashboard.html">
+
+            <i class="bi bi-music-note-beamed"></i>
+
+            Pakistan <span>Music Hub</span>
+
+        </a>
+
+        <small>
+            ADMIN PANEL
+        </small>
+
+    </div>
+
+
+    <div class="admin-profile">
+
+        <div class="admin-avatar">
+            A
+        </div>
+
+        <div>
+
+            <h6>
+                Admin
+            </h6>
+
+            <span>
+                Administrator
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="sidebar-title">
+        MAIN MENU
+    </div>
+
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin-dashboard.html">
+                <i class="bi bi-grid-1x2-fill"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-add-artist.html">
+                <i class="bi bi-people"></i>
+                Manage Artists
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="active">
+                <i class="bi bi-music-note-list"></i>
+                Manage Songs
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="bi bi-disc"></i>
+                Manage Albums
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="bi bi-person-lines-fill"></i>
+                Manage Users
+            </a>
+        </li>
+
+    </ul>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="#">
+            <i class="bi bi-gear"></i>
+            Settings
+        </a>
+
+        <a href="index.html">
+            <i class="bi bi-box-arrow-left"></i>
+            Back to Website
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main-content">
+
+
+    <!-- HEADER -->
+
+    <div class="page-header">
+
+        <div>
+
+            <span>
+                SONG MANAGEMENT
+            </span>
+
+            <h1>
+                Add New Song
+            </h1>
+
+            <p>
+                Add a new song to the Pakistan Music Hub library.
+            </p>
+
+        </div>
+
+
+        <a
+            href="admin-dashboard.html"
+            class="back-btn"
+        >
+
+            <i class="bi bi-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <div class="form-card">
+
+
+        <div class="form-card-header">
+
+            <div class="form-icon">
+                <i class="bi bi-music-note-beamed"></i>
+            </div>
+
+            <div>
+
+                <h2>
+                    Song Information
+                </h2>
+
+                <p>
+                    Enter all details about the song.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form id="songForm">
+
+
+            <div class="row g-4">
+
+
+                <!-- TITLE -->
+
+                <div class="col-12">
+
+                    <label>
+                        Song Title
+                        <span>*</span>
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-music-note"></i>
+
+                        <input
+                            type="text"
+                            name="title"
+                            placeholder="e.g. Tajdar-e-Haram"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- ARTIST -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Artist
+                        <span>*</span>
+                    </label>
+
+                    <select
+                        name="artist"
+                        required
+                    >
+
+                        <option value="">
+                            Select Artist
+                        </option>
+
+                        <option>
+                            Atif Aslam
+                        </option>
+
+                        <option>
+                            Ali Zafar
+                        </option>
+
+                        <option>
+                            Asim Azhar
+                        </option>
+
+                        <option>
+                            Rahat Fateh Ali Khan
+                        </option>
+
+                        <option>
+                            Abida Parveen
+                        </option>
+
+                        <option>
+                            Young Stunners
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ALBUM -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Album
+                    </label>
+
+                    <select name="album">
+
+                        <option value="">
+                            Select Album
+                        </option>
+
+                        <option>
+                            Coke Studio
+                        </option>
+
+                        <option>
+                            Sufi Collection
+                        </option>
+
+                        <option>
+                            Rang-e-Mohabbat
+                        </option>
+
+                        <option>
+                            No Album / Single
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- GENRE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Genre
+                        <span>*</span>
+                    </label>
+
+                    <select
+                        name="genre"
+                        required
+                    >
+
+                        <option value="">
+                            Select Genre
+                        </option>
+
+                        <option>
+                            Pop
+                        </option>
+
+                        <option>
+                            Rock
+                        </option>
+
+                        <option>
+                            Hip-Hop
+                        </option>
+
+                        <option>
+                            Qawwali
+                        </option>
+
+                        <option>
+                            Sufi
+                        </option>
+
+                        <option>
+                            Folk
+                        </option>
+
+                        <option>
+                            Classical
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- LANGUAGE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Language
+                        <span>*</span>
+                    </label>
+
+                    <select
+                        name="language"
+                        required
+                    >
+
+                        <option value="">
+                            Select Language
+                        </option>
+
+                        <option>
+                            Urdu
+                        </option>
+
+                        <option>
+                            Punjabi
+                        </option>
+
+                        <option>
+                            Pashto
+                        </option>
+
+                        <option>
+                            Sindhi
+                        </option>
+
+                        <option>
+                            English
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- RELEASE DATE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Release Date
+                        <span>*</span>
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-calendar3"></i>
+
+                        <input
+                            type="date"
+                            name="release_date"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- DURATION -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Duration
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-clock"></i>
+
+                        <input
+                            type="text"
+                            name="duration"
+                            placeholder="e.g. 04:35"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- COVER URL -->
+
+                <div class="col-12">
+
+                    <label>
+                        Cover Image URL
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-image"></i>
+
+                        <input
+                            type="url"
+                            name="cover_image"
+                            placeholder="https://example.com/song-cover.jpg"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- YOUTUBE -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        YouTube URL
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-youtube"></i>
+
+                        <input
+                            type="url"
+                            name="youtube_url"
+                            placeholder="https://youtube.com/watch?v=..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- SPOTIFY -->
+
+                <div class="col-md-6">
+
+                    <label>
+                        Spotify Link
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="bi bi-spotify"></i>
+
+                        <input
+                            type="url"
+                            name="spotify_link"
+                            placeholder="https://open.spotify.com/track/..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESCRIPTION -->
+
+                <div class="col-12">
+
+                    <label>
+                        Song Description
+                    </label>
+
+                    <textarea
+                        name="description"
+                        rows="5"
+                        placeholder="Write a short description about this song..."
+                    ></textarea>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- BUTTONS -->
+
+            <div class="form-actions">
+
+                <button
+                    type="reset"
+                    class="cancel-btn"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+
+                    <i class="bi bi-check-lg"></i>
+
+                    Add Song
+
+                </button>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+</main>
+
+
+<script>
+
+document.getElementById("songForm").addEventListener(
+    "submit",
+    function(event) {
+
+        event.preventDefault();
+
+        alert("Song added successfully!");
+
+        this.reset();
+
+    }
+);
+
+</script>
+
+
+</body>
+</html>
+
+
+
+
